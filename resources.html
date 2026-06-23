@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>참고 자료 - VR 방탈출 수업</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+.resource-section-title {
+  font-size: 1.3rem; font-weight: 800;
+  margin: 3rem 0 1.5rem;
+  display: flex; align-items: center; gap: 10px;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border);
+}
+.teacher-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(108,63,197,0.3);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.rubric-table {
+  width: 100%; border-collapse: collapse;
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.rubric-table th {
+  background: var(--color-primary);
+  color: white; padding: 12px 16px;
+  font-size: 0.9rem; font-weight: 700;
+  text-align: left;
+}
+.rubric-table td {
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+  font-size: 0.88rem; color: var(--text-secondary);
+  vertical-align: top;
+}
+.rubric-table tr:hover td { background: rgba(108,63,197,0.05); }
+.rubric-table .score {
+  font-weight: 700; color: var(--color-primary-light);
+  white-space: nowrap;
+}
+.link-card {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.5rem;
+  transition: var(--transition);
+}
+.link-card:hover { border-color: var(--color-primary); color: var(--color-primary-light); }
+.link-icon { font-size: 1.5rem; flex-shrink: 0; }
+.link-info h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.2rem; }
+.link-info p { font-size: 0.82rem; color: var(--text-secondary); }
+.link-arrow { margin-left: auto; color: var(--text-muted); font-size: 1.1rem; }
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">🔐</div><span>VR 방탈출</span></a>
+    <div class="nav-links">
+      <a href="index.html">홈</a>
+      <a href="theory.html">이론 학습</a>
+      <a href="practice.html">실습 가이드</a>
+      <a href="gallery.html">작품 갤러리</a>
+      <a href="resources.html" class="active">참고 자료</a>
+    </div>
+    <a href="#teacher" class="nav-teacher-btn">👩‍🏫 교사 전용</a>
+  </div>
+</nav>
+
+<main class="page-wrapper">
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="index.html">홈</a> <span>›</span> <span>참고 자료</span></div>
+    <h1>📎 참고 자료</h1>
+    <p>막혔을 때 도움이 되는 FAQ, 다운로드, 외부 링크 모음</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- ── FAQ ── -->
+      <div id="faq" class="resource-section-title">❓ 자주 묻는 질문 (FAQ)</div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">CoSpaces Edu에 로그인이 안 돼요. <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">선생님께 받은 Class 코드가 올바른지 확인해요. 코드는 대소문자를 구분해요. 브라우저는 Chrome 또는 Edge를 사용하는 것이 가장 안정적이에요. 학교 네트워크 방화벽으로 차단될 수 있으니 학교 IT 담당 선생님께 문의해보세요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">작업하다가 저장이 안 되는 것 같아요. <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">CoSpaces Edu는 자동 저장이 기본이에요. 상단에 "Saved" 또는 구름 아이콘이 표시되면 저장된 거예요. 인터넷이 불안정하면 저장이 안 될 수 있으니 Ctrl+S로 수동 저장도 습관화하세요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">오브젝트가 공중에 떠있어요. 어떻게 바닥에 놓나요? <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">오브젝트를 선택한 다음 우측 속성 패널에서 Y 위치 값을 조정해요. 또는 오브젝트를 클릭한 상태에서 아래 방향 화살표 핸들을 드래그해 낮춰요. [Snap to ground] 기능이 있다면 활용해보세요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">CoBlocks에서 블록 연결이 안 돼요. <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">블록을 드래그할 때 연결 부위가 노란색 또는 파란색으로 하이라이트되면 연결 가능한 상태예요. 블록을 조금 더 가까이 가져가면 연결돼요. "If ~ then" 블록은 내부 공간에 다른 블록을 넣는 방식이에요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">플레이 모드에서 카메라가 벽을 통과해요. <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">CoSpaces 기본 설정에서 벽에 물리 충돌이 자동으로 적용되지 않아요. 벽 오브젝트를 클릭한 후 속성 패널에서 [Collider] 또는 [Physics] 옵션을 켜면 카메라가 통과하지 않아요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">영어 인터페이스를 한국어로 바꿀 수 있나요? <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">CoSpaces Edu 자체는 한국어를 공식 지원하지 않아요. 대신 Chrome 브라우저의 자동 번역 기능을 켜면 어느 정도 한국어로 볼 수 있어요. 주요 용어는 이론 학습 페이지의 인터페이스 투어를 참고하세요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">퍼즐 정답 숫자를 바꾸고 싶어요. <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">CoBlocks 에디터를 열어 "If input = '1234'" 부분의 숫자를 원하는 값으로 변경하면 돼요. 텍스트로 된 정답을 원하면 숫자 대신 단어를 입력해도 돼요. 대소문자, 띄어쓰기도 정확히 일치해야 해요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">작품을 스마트폰에서 VR 모드로 체험할 수 있나요? <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">공유 링크를 스마트폰 브라우저에서 열면 자이로스코프로 360도 체험이 가능해요. 화면 오른쪽 하단의 [VR 아이콘]을 탭하면 구글 카드보드 모드도 지원해요!</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">텍스트 오브젝트에 줄바꿈을 하고 싶어요. <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">텍스트 오브젝트 편집 모드에서 Enter 키를 누르면 줄바꿈이 돼요. 텍스트 오브젝트의 크기를 충분히 늘려야 여러 줄이 잘 보여요.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">다른 친구의 Space를 참고할 수 있나요? <span class="faq-arrow">▼</span></div>
+          <div class="faq-answer">갤러리에 올라온 공유 링크로 다른 친구의 방탈출을 직접 체험할 수 있어요. 단, 편집 권한은 본인과 교사만 가져요. 아이디어만 참고하고 나만의 독창적인 작품을 만들어보세요!</div>
+        </div>
+      </div>
+
+      <!-- ── DOWNLOADS ── -->
+      <div id="download" class="resource-section-title">📥 자료 다운로드</div>
+
+      <div class="download-grid">
+        <div class="download-card">
+          <div class="dl-icon">📋</div>
+          <div class="dl-info">
+            <h4>스토리보드 템플릿</h4>
+            <p>PDF · A4 · 기획 양식</p>
+          </div>
+          <a href="#" class="dl-btn" onclick="alert('실제 수업에서는 PDF 파일 경로를 연결해주세요!'); return false;">다운로드</a>
+        </div>
+        <div class="download-card">
+          <div class="dl-icon">✅</div>
+          <div class="dl-info">
+            <h4>완성 체크리스트</h4>
+            <p>PDF · 자가 점검용</p>
+          </div>
+          <a href="#" class="dl-btn" onclick="alert('실제 수업에서는 PDF 파일 경로를 연결해주세요!'); return false;">다운로드</a>
+        </div>
+        <div class="download-card">
+          <div class="dl-icon">📊</div>
+          <div class="dl-info">
+            <h4>평가 루브릭</h4>
+            <p>PDF · 교사용 평가 기준</p>
+          </div>
+          <a href="#" class="dl-btn" onclick="alert('실제 수업에서는 PDF 파일 경로를 연결해주세요!'); return false;">다운로드</a>
+        </div>
+        <div class="download-card">
+          <div class="dl-icon">📅</div>
+          <div class="dl-info">
+            <h4>7차시 수업 계획서</h4>
+            <p>DOCX · 교사용 수업안</p>
+          </div>
+          <a href="#" class="dl-btn" onclick="alert('실제 수업에서는 파일 경로를 연결해주세요!'); return false;">다운로드</a>
+        </div>
+      </div>
+
+      <!-- ── EXTERNAL LINKS ── -->
+      <div class="resource-section-title">🔗 외부 링크 모음</div>
+
+      <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:3rem;">
+        <a href="https://cospaces.io/edu/" target="_blank" class="link-card">
+          <span class="link-icon">🌐</span>
+          <div class="link-info"><h4>CoSpaces Edu 공식 사이트</h4><p>딜라이텍스 CoSpaces Edu 메인 페이지 및 로그인</p></div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a href="https://cospaces.io/edu/tutorials" target="_blank" class="link-card">
+          <span class="link-icon">🎥</span>
+          <div class="link-info"><h4>공식 튜토리얼 영상</h4><p>CoSpaces Edu 공식 유튜브 튜토리얼 모음</p></div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a href="https://edu.cospaces.io/Studio" target="_blank" class="link-card">
+          <span class="link-icon">🛠️</span>
+          <div class="link-info"><h4>CoSpaces 스튜디오 바로가기</h4><p>로그인 후 내 Space를 바로 편집해요</p></div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a href="https://cospaces.io/edu/Community" target="_blank" class="link-card">
+          <span class="link-icon">👥</span>
+          <div class="link-info"><h4>CoSpaces 커뮤니티</h4><p>전 세계 학생·교사들의 작품을 탐색해요</p></div>
+          <span class="link-arrow">↗</span>
+        </a>
+      </div>
+
+      <!-- ── TEACHER SECTION ── -->
+      <div id="teacher" class="resource-section-title">👩‍🏫 교사 전용 자료</div>
+
+      <div class="teacher-card">
+        <div style="font-size:2.5rem;margin-bottom:0.8rem;">🔒</div>
+        <h3 style="margin-bottom:0.5rem;">교사 전용 페이지</h3>
+        <p style="color:var(--text-secondary);margin-bottom:1.5rem;">수업 계획서, 평가 루브릭, 학생 진도 현황은 교사용 계정으로 접근해요.<br>CoSpaces Edu Class 담당 교사 계정으로 로그인하면 이용 가능합니다.</p>
+        <a href="https://cospaces.io/edu/" target="_blank" class="btn btn-primary">👩‍🏫 교사 계정으로 로그인</a>
+      </div>
+
+      <!-- RUBRIC -->
+      <h3 style="font-size:1.1rem;margin-bottom:1rem;">📊 평가 루브릭 미리보기</h3>
+      <div style="overflow-x:auto;margin-bottom:3rem;">
+        <table class="rubric-table">
+          <thead>
+            <tr>
+              <th>평가 영역</th>
+              <th>우수 (4점)</th>
+              <th>보통 (3점)</th>
+              <th>미흡 (2점)</th>
+              <th class="score">배점</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>창의성</strong><br>스토리·테마 독창성</td>
+              <td>테마가 독창적이고 스토리가 풍부함</td>
+              <td>일반적인 테마지만 스토리 있음</td>
+              <td>테마나 스토리가 미완성</td>
+              <td class="score">20점</td>
+            </tr>
+            <tr>
+              <td><strong>기술 구현</strong><br>CoBlocks 코딩</td>
+              <td>2개 이상 퍼즐이 오류 없이 동작</td>
+              <td>1개 이상 퍼즐 동작, 일부 오류</td>
+              <td>코딩이 거의 없거나 작동 안 함</td>
+              <td class="score">30점</td>
+            </tr>
+            <tr>
+              <td><strong>공간 디자인</strong><br>환경 구성</td>
+              <td>테마에 맞는 소품이 충분히 배치됨</td>
+              <td>기본 공간은 완성, 소품 적음</td>
+              <td>배경·벽만 있거나 거의 비어있음</td>
+              <td class="score">20점</td>
+            </tr>
+            <tr>
+              <td><strong>완성도</strong><br>게임 전체 흐름</td>
+              <td>시작~탈출까지 완전히 플레이 가능</td>
+              <td>일부 구간에서 막히거나 오류</td>
+              <td>처음부터 끝까지 플레이 불가</td>
+              <td class="score">20점</td>
+            </tr>
+            <tr>
+              <td><strong>발표·공유</strong><br>설명 및 공유</td>
+              <td>작품 의도를 명확히 설명, 공유 완료</td>
+              <td>간단히 설명, 공유 링크 제출</td>
+              <td>발표 미진행 또는 공유 미완료</td>
+              <td class="score">10점</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div class="brand-name">🔐 VR 방탈출 수업</div><p>CoSpaces Edu(딜라이텍스) 중학교 수업</p></div>
+    <div class="footer-links"><h4>바로가기</h4><ul><li><a href="theory.html">이론 학습</a></li><li><a href="practice.html">실습 가이드</a></li><li><a href="gallery.html">작품 갤러리</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 VR 방탈출 수업 프로그램</span></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

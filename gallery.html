@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>작품 갤러리 - VR 방탈출 수업</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+.gallery-hero-stat {
+  display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+.g-stat { text-align: center; }
+.g-stat .num { font-size: 1.8rem; font-weight: 900; color: var(--color-primary-light); }
+.g-stat .label { font-size: 0.82rem; color: var(--text-secondary); }
+
+.empty-state {
+  text-align: center; padding: 4rem;
+  color: var(--text-muted);
+}
+.empty-state .empty-icon { font-size: 4rem; margin-bottom: 1rem; }
+
+.submit-section {
+  background: linear-gradient(135deg, rgba(108,63,197,0.15), rgba(0,201,167,0.08));
+  border: 1px solid rgba(108,63,197,0.25);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">🔐</div><span>VR 방탈출</span></a>
+    <div class="nav-links">
+      <a href="index.html">홈</a>
+      <a href="theory.html">이론 학습</a>
+      <a href="practice.html">실습 가이드</a>
+      <a href="gallery.html" class="active">작품 갤러리</a>
+      <a href="resources.html">참고 자료</a>
+    </div>
+    <a href="resources.html#teacher" class="nav-teacher-btn">👩‍🏫 교사 전용</a>
+  </div>
+</nav>
+
+<main class="page-wrapper">
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="index.html">홈</a> <span>›</span> <span>작품 갤러리</span></div>
+    <h1>🖼️ 작품 갤러리</h1>
+    <p>우리 반 친구들이 만든 VR 방탈출 작품을 감상하고 체험해봐요</p>
+    <div class="gallery-hero-stat">
+      <div class="g-stat"><div class="num">6</div><div class="label">등록 작품</div></div>
+      <div class="g-stat"><div class="num">1</div><div class="label">우수작</div></div>
+      <div class="g-stat"><div class="num">24</div><div class="label">총 좋아요</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- FILTERS -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">전체 보기</button>
+        <button class="filter-btn" data-filter="1반">1반</button>
+        <button class="filter-btn" data-filter="2반">2반</button>
+        <button class="filter-btn" data-filter="3반">3반</button>
+        <button class="filter-btn" data-filter="featured">🏆 우수작</button>
+      </div>
+
+      <!-- GALLERY GRID -->
+      <div class="gallery-grid">
+
+        <!-- 우수작 -->
+        <div class="gallery-card featured" data-class="1반">
+          <div class="gallery-thumb" style="background:linear-gradient(135deg,#2A1A4E,#1A3A2E);">
+            🏰
+            <span class="featured-badge">🏆 우수작</span>
+          </div>
+          <div class="gallery-info">
+            <h3>이집트 신전의 저주</h3>
+            <div class="maker">👤 김민준 · 1반 · 2026.06.15</div>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.8rem;">고대 이집트 신전에 갇힌 고고학자! 상형문자 3개를 해독해야만 탈출할 수 있다.</p>
+            <div class="gallery-actions">
+              <button class="like-btn" data-id="work1" data-count="8">❤️ <span class="like-count">8</span></button>
+              <a href="https://cospaces.io/edu/" target="_blank" class="play-btn">▶ 체험하기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-class="1반">
+          <div class="gallery-thumb" style="background:linear-gradient(135deg,#1A2A4E,#0A1A2E);">🚀</div>
+          <div class="gallery-info">
+            <h3>우주 정거장 탈출</h3>
+            <div class="maker">👤 이서연 · 1반 · 2026.06.16</div>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.8rem;">고장난 우주선에서 산소가 떨어지기 전에 탈출 포드를 작동시켜라!</p>
+            <div class="gallery-actions">
+              <button class="like-btn" data-id="work2" data-count="5">❤️ <span class="like-count">5</span></button>
+              <a href="https://cospaces.io/edu/" target="_blank" class="play-btn">▶ 체험하기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-class="2반">
+          <div class="gallery-thumb" style="background:linear-gradient(135deg,#1A3A1A,#0A2A1A);">🧪</div>
+          <div class="gallery-info">
+            <h3>박사의 비밀 연구소</h3>
+            <div class="maker">👤 박지호 · 2반 · 2026.06.16</div>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.8rem;">미친 박사의 연구소에서 실험 재료가 되기 전에 탈출해야 한다!</p>
+            <div class="gallery-actions">
+              <button class="like-btn" data-id="work3" data-count="4">❤️ <span class="like-count">4</span></button>
+              <a href="https://cospaces.io/edu/" target="_blank" class="play-btn">▶ 체험하기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-class="2반">
+          <div class="gallery-thumb" style="background:linear-gradient(135deg,#3A1A1A,#2A0A0A);">👻</div>
+          <div class="gallery-info">
+            <h3>귀신 저택 미스터리</h3>
+            <div class="maker">👤 최하은 · 2반 · 2026.06.17</div>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.8rem;">100년 전 실종된 가족의 비밀을 밝혀내며 저택을 탈출하라!</p>
+            <div class="gallery-actions">
+              <button class="like-btn" data-id="work4" data-count="3">❤️ <span class="like-count">3</span></button>
+              <a href="https://cospaces.io/edu/" target="_blank" class="play-btn">▶ 체험하기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-class="3반">
+          <div class="gallery-thumb" style="background:linear-gradient(135deg,#1A2A3A,#0A1A3A);">🌊</div>
+          <div class="gallery-info">
+            <h3>심해 잠수함 탈출</h3>
+            <div class="maker">👤 정우성 · 3반 · 2026.06.17</div>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.8rem;">해저 3000m에서 고장난 잠수함! 수압이 높아지기 전에 수리해야 한다.</p>
+            <div class="gallery-actions">
+              <button class="like-btn" data-id="work5" data-count="2">❤️ <span class="like-count">2</span></button>
+              <a href="https://cospaces.io/edu/" target="_blank" class="play-btn">▶ 체험하기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-card" data-class="3반">
+          <div class="gallery-thumb" style="background:linear-gradient(135deg,#2A1A3A,#1A0A2A);">🕰️</div>
+          <div class="gallery-info">
+            <h3>타임머신 고장!</h3>
+            <div class="maker">👤 강나영 · 3반 · 2026.06.18</div>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.8rem;">중세 시대에 갇힌 타임머신 여행자. 부품을 찾아 수리하고 미래로 돌아가라!</p>
+            <div class="gallery-actions">
+              <button class="like-btn" data-id="work6" data-count="2">❤️ <span class="like-count">2</span></button>
+              <a href="https://cospaces.io/edu/" target="_blank" class="play-btn">▶ 체험하기</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /gallery-grid -->
+
+      <!-- SUBMIT SECTION -->
+      <div class="submit-section">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">📤</div>
+        <h3 style="font-size:1.3rem;margin-bottom:0.5rem;">내 작품을 올리려면?</h3>
+        <p style="color:var(--text-secondary);margin-bottom:1.5rem;">CoSpaces Edu에서 공유 링크를 생성한 다음 선생님께 제출해주세요.<br>승인 후 이 갤러리에 자동으로 등록돼요!</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="practice.html" class="btn btn-primary">🛠️ 작품 완성하러 가기</a>
+          <a href="resources.html#teacher" class="btn btn-secondary">📩 선생님께 제출</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div class="brand-name">🔐 VR 방탈출 수업</div><p>CoSpaces Edu(딜라이텍스) 중학교 수업</p></div>
+    <div class="footer-links"><h4>바로가기</h4><ul><li><a href="theory.html">이론 학습</a></li><li><a href="practice.html">실습 가이드</a></li><li><a href="resources.html">참고 자료</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 VR 방탈출 수업 프로그램</span></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

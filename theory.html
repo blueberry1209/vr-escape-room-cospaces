@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이론 학습 - VR 방탈출 수업</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">🔐</div><span>VR 방탈출</span></a>
+    <div class="nav-links">
+      <a href="index.html">홈</a>
+      <a href="theory.html" class="active">이론 학습</a>
+      <a href="practice.html">실습 가이드</a>
+      <a href="gallery.html">작품 갤러리</a>
+      <a href="resources.html">참고 자료</a>
+    </div>
+    <a href="resources.html#teacher" class="nav-teacher-btn">👩‍🏫 교사 전용</a>
+  </div>
+</nav>
+
+<main class="page-wrapper">
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="index.html">홈</a> <span>›</span> <span>이론 학습</span></div>
+    <h1>📚 이론 학습</h1>
+    <p>VR 개념부터 CoSpaces 사용법까지, 수업 시작 전 핵심 내용을 익혀요</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- TABS -->
+      <div class="theory-tabs">
+        <button class="theory-tab active" data-tab="tab-vr">01. VR이란?</button>
+        <button class="theory-tab" data-tab="tab-escape">02. 방탈출 디자인</button>
+        <button class="theory-tab" data-tab="tab-cospaces">03. CoSpaces 투어</button>
+        <button class="theory-tab" data-tab="tab-storyboard">04. 스토리보드</button>
+      </div>
+
+      <!-- TAB 1: VR이란? -->
+      <div id="tab-vr" class="theory-tab-content active">
+        <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:0.5rem;">🌐 VR이란 무엇인가?</h2>
+        <p style="color:var(--text-secondary);margin-bottom:2rem;">컴퓨터로 만든 가상의 세계를 실제처럼 느끼게 해주는 기술이에요.</p>
+
+        <div class="concept-grid">
+          <div class="concept-card">
+            <div class="concept-emoji">🥽</div>
+            <h4>VR (가상현실)</h4>
+            <p>완전히 새로운 가상 세계에 들어가는 경험. 현실은 차단되고 디지털 세계만 보여요.</p>
+          </div>
+          <div class="concept-card">
+            <div class="concept-emoji">📱</div>
+            <h4>AR (증강현실)</h4>
+            <p>현실 위에 디지털 정보를 겹쳐 보여요. 포켓몬GO, 이케아 앱이 대표적 예시예요.</p>
+          </div>
+          <div class="concept-card">
+            <div class="concept-emoji">🔀</div>
+            <h4>MR (혼합현실)</h4>
+            <p>VR + AR의 결합. 가상 물체가 현실 공간과 상호작용해요. Meta Quest가 예시예요.</p>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <div class="info-title">💡 핵심 포인트</div>
+          CoSpaces Edu로 만드는 것은 <strong>WebVR</strong>이에요. 스마트폰이나 PC 브라우저에서 바로 체험할 수 있어요!
+        </div>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.2rem;">VR 기기의 종류</h3>
+        <div class="grid-4" style="margin-bottom:2rem;">
+          <div class="card" style="text-align:center;padding:1.2rem;">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">📦</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">카드보드</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">스마트폰 + 종이박스, 가장 저렴</p>
+          </div>
+          <div class="card" style="text-align:center;padding:1.2rem;">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">🎮</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">오큘러스 Quest</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">독립형, PC 없이 사용 가능</p>
+          </div>
+          <div class="card" style="text-align:center;padding:1.2rem;">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">💻</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">PC VR</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">고품질 그래픽, PC 연결 필요</p>
+          </div>
+          <div class="card" style="text-align:center;padding:1.2rem;">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">🌐</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">WebVR</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">브라우저에서 바로 체험 ← 우리 수업!</p>
+          </div>
+        </div>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.2rem;">VR 활용 분야</h3>
+        <div class="grid-3" style="margin-bottom:2rem;">
+          <div class="card"><h4 style="margin-bottom:0.5rem;">🏥 의료·재활</h4><p style="font-size:0.88rem;color:var(--text-secondary);">공포증 치료, 수술 시뮬레이션, 재활 훈련</p></div>
+          <div class="card"><h4 style="margin-bottom:0.5rem;">📖 교육</h4><p style="font-size:0.88rem;color:var(--text-secondary);">역사 현장 체험, 과학 실험, 직업 체험</p></div>
+          <div class="card"><h4 style="margin-bottom:0.5rem;">🎮 게임·엔터</h4><p style="font-size:0.88rem;color:var(--text-secondary);">몰입형 게임, 가상 공연, 스포츠 중계</p></div>
+          <div class="card"><h4 style="margin-bottom:0.5rem;">🏗️ 건축·설계</h4><p style="font-size:0.88rem;color:var(--text-secondary);">건물 완성 전 가상 투어, 인테리어 시뮬레이션</p></div>
+          <div class="card"><h4 style="margin-bottom:0.5rem;">✈️ 군사·훈련</h4><p style="font-size:0.88rem;color:var(--text-secondary);">파일럿 훈련, 위험 상황 대응 훈련</p></div>
+          <div class="card"><h4 style="margin-bottom:0.5rem;">🛒 쇼핑</h4><p style="font-size:0.88rem;color:var(--text-secondary);">가상 피팅룸, 가구 배치 미리보기</p></div>
+        </div>
+
+        <!-- QUIZ -->
+        <div class="quiz-box">
+          <h3>✏️ 개념 확인 퀴즈</h3>
+          <div class="quiz-question">
+            <p>1. 현실 위에 디지털 정보를 겹쳐 보여주는 기술은 무엇인가요?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="q1" data-correct="false"> VR (가상현실)</label>
+              <label class="quiz-option"><input type="radio" name="q1" data-correct="true"> AR (증강현실)</label>
+              <label class="quiz-option"><input type="radio" name="q1" data-correct="false"> AI (인공지능)</label>
+            </div>
+          </div>
+          <div class="quiz-question">
+            <p>2. CoSpaces Edu로 만든 VR 콘텐츠는 어디서 체험할 수 있나요?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="q2" data-correct="false"> 전용 VR 기기에서만</label>
+              <label class="quiz-option"><input type="radio" name="q2" data-correct="false"> 앱 설치 후에만</label>
+              <label class="quiz-option"><input type="radio" name="q2" data-correct="true"> 스마트폰·PC 브라우저에서 바로</label>
+            </div>
+          </div>
+          <div class="quiz-question">
+            <p>3. VR 기기 중 PC 없이 독립적으로 사용할 수 있는 기기는?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="q3" data-correct="false"> 카드보드</label>
+              <label class="quiz-option"><input type="radio" name="q3" data-correct="true"> 오큘러스 Quest</label>
+              <label class="quiz-option"><input type="radio" name="q3" data-correct="false"> PC VR 헤드셋</label>
+            </div>
+          </div>
+          <button class="quiz-submit">정답 확인</button>
+          <div class="quiz-result"></div>
+        </div>
+      </div>
+
+      <!-- TAB 2: 방탈출 디자인 -->
+      <div id="tab-escape" class="theory-tab-content">
+        <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:0.5rem;">🔐 방탈출 게임 디자인 원리</h2>
+        <p style="color:var(--text-secondary);margin-bottom:2rem;">좋은 방탈출은 공간·퍼즐·스토리·힌트 네 가지가 잘 어우러져야 해요.</p>
+
+        <h3 style="margin-bottom:1rem;font-size:1.15rem;">방탈출 4대 구성 요소</h3>
+        <div class="grid-4" style="margin-bottom:2rem;">
+          <div class="card" style="text-align:center;border-top:3px solid var(--color-primary);">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">🏚️</div>
+            <h4 style="margin-bottom:0.4rem;">공간(Space)</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">분위기를 만드는 배경. 테마와 일관된 환경 디자인</p>
+          </div>
+          <div class="card" style="text-align:center;border-top:3px solid var(--color-secondary);">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">🧩</div>
+            <h4 style="margin-bottom:0.4rem;">퍼즐(Puzzle)</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">플레이어가 해결해야 하는 논리적 과제</p>
+          </div>
+          <div class="card" style="text-align:center;border-top:3px solid var(--color-accent);">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">📖</div>
+            <h4 style="margin-bottom:0.4rem;">스토리(Story)</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">왜 탈출해야 하는지의 배경 이야기</p>
+          </div>
+          <div class="card" style="text-align:center;border-top:3px solid #FF6B6B;">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">💡</div>
+            <h4 style="margin-bottom:0.4rem;">힌트(Hint)</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">막혔을 때 도움을 주는 단서</p>
+          </div>
+        </div>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.15rem;">좋은 퍼즐의 조건</h3>
+        <div class="info-box mint" style="margin-bottom:1rem;">
+          <div class="info-title">✅ 이런 퍼즐이 재미있어요!</div>
+          논리적으로 연결되고, 너무 쉽지도 너무 어렵지도 않은 적절한 난이도가 핵심이에요.
+        </div>
+        <ul class="step-list" style="margin-bottom:2rem;">
+          <li><div><strong>공정한 단서</strong> — 퍼즐을 풀기 위한 정보가 방 안에 존재해야 해요</div></li>
+          <li><div><strong>일관된 논리</strong> — 퍼즐의 규칙이 처음부터 끝까지 동일해야 해요</div></li>
+          <li><div><strong>난이도 곡선</strong> — 처음엔 쉽고, 갈수록 약간씩 어려워져야 해요</div></li>
+          <li><div><strong>주제 연결</strong> — 퍼즐이 스토리와 공간 테마에 맞아야 해요</div></li>
+          <li><div><strong>성취감 제공</strong> — 퍼즐을 풀었을 때 보람을 느낄 수 있어야 해요</div></li>
+        </ul>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.15rem;">방탈출 테마 아이디어</h3>
+        <div class="grid-3" style="margin-bottom:2rem;">
+          <div class="card"><h4 style="color:var(--color-accent);margin-bottom:0.4rem;">🏰 고대 유적</h4><p style="font-size:0.85rem;color:var(--text-secondary);">이집트 피라미드, 마야 신전 등 역사적 공간 탐험</p></div>
+          <div class="card"><h4 style="color:var(--color-primary-light);margin-bottom:0.4rem;">🚀 우주 정거장</h4><p style="font-size:0.85rem;color:var(--text-secondary);">고장난 우주선에서 탈출하는 SF 테마</p></div>
+          <div class="card"><h4 style="color:var(--color-secondary);margin-bottom:0.4rem;">🧪 과학 연구소</h4><p style="font-size:0.85rem;color:var(--text-secondary);">실험실 폭발을 막으러 탈출하는 스릴</p></div>
+          <div class="card"><h4 style="color:#FF6B6B;margin-bottom:0.4rem;">🏡 귀신의 집</h4><p style="font-size:0.85rem;color:var(--text-secondary);">미스터리한 저택에서 비밀을 밝혀내기</p></div>
+          <div class="card"><h4 style="color:var(--color-accent);margin-bottom:0.4rem;">🌊 해저 탐험</h4><p style="font-size:0.85rem;color:var(--text-secondary);">잠수함 고장, 바다 속에서 살아남기</p></div>
+          <div class="card"><h4 style="color:var(--color-primary-light);margin-bottom:0.4rem;">🕰️ 타임머신</h4><p style="font-size:0.85rem;color:var(--text-secondary);">과거로 돌아가 역사 사건을 해결하기</p></div>
+        </div>
+
+        <div class="quiz-box">
+          <h3>✏️ 개념 확인 퀴즈</h3>
+          <div class="quiz-question">
+            <p>1. 방탈출의 4대 구성 요소가 아닌 것은?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="eq1" data-correct="false"> 공간(Space)</label>
+              <label class="quiz-option"><input type="radio" name="eq1" data-correct="true"> 코딩(Coding)</label>
+              <label class="quiz-option"><input type="radio" name="eq1" data-correct="false"> 스토리(Story)</label>
+            </div>
+          </div>
+          <div class="quiz-question">
+            <p>2. 좋은 퍼즐의 조건으로 가장 중요한 것은?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="eq2" data-correct="false"> 최대한 어렵게 만들기</label>
+              <label class="quiz-option"><input type="radio" name="eq2" data-correct="true"> 공정한 단서와 적절한 난이도</label>
+              <label class="quiz-option"><input type="radio" name="eq2" data-correct="false"> 힌트 없이 만들기</label>
+            </div>
+          </div>
+          <button class="quiz-submit">정답 확인</button>
+          <div class="quiz-result"></div>
+        </div>
+      </div>
+
+      <!-- TAB 3: CoSpaces 투어 -->
+      <div id="tab-cospaces" class="theory-tab-content">
+        <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:0.5rem;">🛠️ CoSpaces Edu 인터페이스 투어</h2>
+        <p style="color:var(--text-secondary);margin-bottom:2rem;">딜라이텍스 도구의 주요 영역과 기능을 미리 익혀둬요.</p>
+
+        <div class="screenshot-placeholder">
+          <div class="ph-icon">🖥️</div>
+          <div><strong>CoSpaces Edu 메인 화면</strong></div>
+          <p style="margin-top:0.3rem;font-size:0.85rem;">[ 실제 수업에서는 이 자리에 CoSpaces Edu 화면 캡처 이미지를 삽입해주세요 ]</p>
+        </div>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.15rem;">주요 UI 영역</h3>
+        <div class="grid-3" style="margin-bottom:2rem;">
+          <div class="card" style="border-left:3px solid var(--color-primary);">
+            <h4 style="color:var(--color-primary-light);margin-bottom:0.5rem;">① 오브젝트 라이브러리 (좌측)</h4>
+            <p style="font-size:0.88rem;color:var(--text-secondary);">가구, 캐릭터, 자연물 등 3D 소품을 검색·선택할 수 있어요. 카테고리별로 분류되어 있어요.</p>
+          </div>
+          <div class="card" style="border-left:3px solid var(--color-secondary);">
+            <h4 style="color:var(--color-secondary);margin-bottom:0.5rem;">② 3D 뷰포트 (중앙)</h4>
+            <p style="font-size:0.88rem;color:var(--text-secondary);">실제 공간을 만드는 작업 영역이에요. 마우스로 오브젝트를 배치하고 카메라를 조작해요.</p>
+          </div>
+          <div class="card" style="border-left:3px solid var(--color-accent);">
+            <h4 style="color:var(--color-accent);margin-bottom:0.5rem;">③ 속성 패널 (우측)</h4>
+            <p style="font-size:0.88rem;color:var(--text-secondary);">선택한 오브젝트의 위치·크기·회전·색상을 조정해요. 코드 연결도 여기서 해요.</p>
+          </div>
+        </div>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.15rem;">카메라 조작법</h3>
+        <div class="grid-4" style="margin-bottom:2rem;">
+          <div class="card" style="text-align:center;padding:1rem;">
+            <div style="font-size:1.8rem;margin-bottom:0.4rem;">🖱️</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">좌클릭 드래그</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">카메라 회전</p>
+          </div>
+          <div class="card" style="text-align:center;padding:1rem;">
+            <div style="font-size:1.8rem;margin-bottom:0.4rem;">⚙️</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">우클릭 드래그</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">카메라 이동(패닝)</p>
+          </div>
+          <div class="card" style="text-align:center;padding:1rem;">
+            <div style="font-size:1.8rem;margin-bottom:0.4rem;">🔍</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">스크롤 휠</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">확대 / 축소</p>
+          </div>
+          <div class="card" style="text-align:center;padding:1rem;">
+            <div style="font-size:1.8rem;margin-bottom:0.4rem;">⌨️</div>
+            <h4 style="font-size:0.9rem;margin-bottom:0.3rem;">WASD 키</h4>
+            <p style="font-size:0.82rem;color:var(--text-secondary);">카메라 상하좌우 이동</p>
+          </div>
+        </div>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.15rem;">CoBlocks 코딩 에디터</h3>
+        <div class="info-box">
+          <div class="info-title">💡 CoBlocks란?</div>
+          스크래치처럼 블록을 연결해서 코딩하는 도구예요. 프로그래밍 경험이 없어도 쉽게 인터랙션을 만들 수 있어요.
+        </div>
+        <div class="grid-3" style="margin:1rem 0 2rem;">
+          <div class="card"><h4 style="color:var(--color-primary-light);margin-bottom:0.4rem;">🎯 이벤트 블록</h4><p style="font-size:0.85rem;color:var(--text-secondary);">"클릭했을 때", "게임 시작 시" 등 트리거 조건</p></div>
+          <div class="card"><h4 style="color:var(--color-secondary);margin-bottom:0.4rem;">⚡ 동작 블록</h4><p style="font-size:0.85rem;color:var(--text-secondary);">"보이기", "숨기기", "이동하기" 등 오브젝트 동작</p></div>
+          <div class="card"><h4 style="color:var(--color-accent);margin-bottom:0.4rem;">🔀 조건 블록</h4><p style="font-size:0.85rem;color:var(--text-secondary);">"만약 ~이라면", 정답 비교 등 논리 제어</p></div>
+        </div>
+
+        <div class="quiz-box">
+          <h3>✏️ 개념 확인 퀴즈</h3>
+          <div class="quiz-question">
+            <p>1. CoSpaces Edu에서 3D 소품을 검색하고 선택하는 영역은?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="cq1" data-correct="false"> 속성 패널 (우측)</label>
+              <label class="quiz-option"><input type="radio" name="cq1" data-correct="true"> 오브젝트 라이브러리 (좌측)</label>
+              <label class="quiz-option"><input type="radio" name="cq1" data-correct="false"> 3D 뷰포트 (중앙)</label>
+            </div>
+          </div>
+          <div class="quiz-question">
+            <p>2. CoBlocks에서 "클릭했을 때" 같은 트리거 조건은 어떤 블록인가요?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="cq2" data-correct="true"> 이벤트 블록</label>
+              <label class="quiz-option"><input type="radio" name="cq2" data-correct="false"> 동작 블록</label>
+              <label class="quiz-option"><input type="radio" name="cq2" data-correct="false"> 조건 블록</label>
+            </div>
+          </div>
+          <button class="quiz-submit">정답 확인</button>
+          <div class="quiz-result"></div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 스토리보드 -->
+      <div id="tab-storyboard" class="theory-tab-content">
+        <h2 style="font-size:1.6rem;font-weight:800;margin-bottom:0.5rem;">📋 스토리보드 작성법</h2>
+        <p style="color:var(--text-secondary);margin-bottom:2rem;">만들기 전에 설계도를 그리면 훨씬 빠르고 완성도 높은 작품이 나와요.</p>
+
+        <ul class="step-list" style="margin-bottom:2rem;">
+          <li><div><strong>스토리 설정</strong> — 테마, 배경 이야기, 목표(왜 탈출해야 하는지)를 정해요</div></li>
+          <li><div><strong>공간 구성</strong> — 방의 크기, 분위기, 주요 소품 목록을 스케치해요</div></li>
+          <li><div><strong>퍼즐 흐름도</strong> — 퍼즐 1 → 2 → 3 → 탈출 순서와 연결 방식을 그려요</div></li>
+          <li><div><strong>힌트 배치</strong> — 각 퍼즐에 몇 개의 힌트를 어디에 배치할지 정해요</div></li>
+        </ul>
+
+        <div class="info-box mint">
+          <div class="info-title">📝 스토리보드 예시: "고대 신전 탈출"</div>
+          <strong>배경:</strong> 고고학자인 나는 이집트 신전에 갇혔다. 세 개의 상형문자 퍼즐을 풀어야 문이 열린다.<br>
+          <strong>퍼즐 흐름:</strong> 항아리 색상 퍼즐 → 숫자 코드 자물쇠 → 상형문자 해독 → 탈출<br>
+          <strong>힌트:</strong> 각 퍼즐마다 1개씩, 벽화나 두루마리 형태로 배치
+        </div>
+
+        <h3 style="margin:2rem 0 1rem;font-size:1.15rem;">스토리보드 템플릿 항목</h3>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;margin-bottom:2rem;">
+          <div class="grid-2">
+            <div>
+              <p style="font-size:0.85rem;font-weight:700;color:var(--color-primary-light);margin-bottom:0.5rem;">기본 정보</p>
+              <ul style="font-size:0.88rem;color:var(--text-secondary);display:flex;flex-direction:column;gap:6px;">
+                <li>□ 테마 / 장르</li>
+                <li>□ 오프닝 스토리 (2~3줄)</li>
+                <li>□ 탈출 성공 조건</li>
+                <li>□ 공간 분위기 키워드 (예: 어둡고 신비로운)</li>
+              </ul>
+            </div>
+            <div>
+              <p style="font-size:0.85rem;font-weight:700;color:var(--color-secondary);margin-bottom:0.5rem;">퍼즐 설계</p>
+              <ul style="font-size:0.88rem;color:var(--text-secondary);display:flex;flex-direction:column;gap:6px;">
+                <li>□ 퍼즐 1: 이름 / 방법 / 정답</li>
+                <li>□ 퍼즐 2: 이름 / 방법 / 정답</li>
+                <li>□ 퍼즐 3: 이름 / 방법 / 정답</li>
+                <li>□ 최종 탈출 조건</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center;">
+          <a href="resources.html#download" class="btn btn-mint">📥 스토리보드 템플릿 다운로드</a>
+        </div>
+
+        <div class="quiz-box">
+          <h3>✏️ 개념 확인 퀴즈</h3>
+          <div class="quiz-question">
+            <p>1. 스토리보드 작성 순서로 올바른 것은?</p>
+            <div class="quiz-options">
+              <label class="quiz-option"><input type="radio" name="sq1" data-correct="false"> 퍼즐 흐름도 → 스토리 설정 → 공간 구성 → 힌트 배치</label>
+              <label class="quiz-option"><input type="radio" name="sq1" data-correct="true"> 스토리 설정 → 공간 구성 → 퍼즐 흐름도 → 힌트 배치</label>
+              <label class="quiz-option"><input type="radio" name="sq1" data-correct="false"> 힌트 배치 → 퍼즐 흐름도 → 공간 구성 → 스토리 설정</label>
+            </div>
+          </div>
+          <button class="quiz-submit">정답 확인</button>
+          <div class="quiz-result"></div>
+        </div>
+
+        <div style="text-align:center;margin-top:2.5rem;padding:2rem;background:rgba(108,63,197,0.1);border-radius:var(--radius);border:1px solid rgba(108,63,197,0.2);">
+          <p style="margin-bottom:1rem;font-size:1.05rem;">이론 학습을 마쳤나요? 이제 실습을 시작해봐요! 🚀</p>
+          <a href="practice.html" class="btn btn-primary btn-lg">🛠️ 실습 가이드로 이동</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div class="brand-name">🔐 VR 방탈출 수업</div><p>CoSpaces Edu(딜라이텍스) 중학교 수업</p></div>
+    <div class="footer-links"><h4>바로가기</h4><ul><li><a href="practice.html">실습 가이드</a></li><li><a href="gallery.html">작품 갤러리</a></li><li><a href="resources.html">참고 자료</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 VR 방탈출 수업 프로그램</span></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
